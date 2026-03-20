@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}HR — Title Validation{% endblock %}
+{% block module %}hr{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Title Validation</h1>
+</div>
+
+<div class="card" style="margin-bottom: 24px;">
+    <div class="card-header">Master Data Reference — {{ master_data|length }} Valid Titles</div>
+    <table data-erp-screen="title_master_data">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Expected Department</th>
+                <th>Level</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for title, info in master_data.items() %}
+            <tr>
+                <td data-erp-field="master_title">{{ title }}</td>
+                <td data-erp-field="master_department">{{ info.department }}</td>
+                <td data-erp-field="master_level">{{ info.level }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<div class="card">
+    <div class="card-header">Validation Results</div>
+    <table data-erp-screen="title_validation">
+        <thead>
+            <tr>
+                <th>Employee ID</th>
+                <th>Name</th>
+                <th>Title</th>
+                <th>Department</th>
+                <th>Expected Dept</th>
+                <th>Validation</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for v in validations %}
+            <tr data-erp-record-id="{{ v.employee_id }}" data-erp-status="{{ v.status }}">
+                <td data-erp-field="employee_id">{{ v.employee_id }}</td>
+                <td data-erp-field="name">{{ v.name }}</td>
+                <td data-erp-field="title">{{ v.title }}</td>
+                <td data-erp-field="department">{{ v.department }}</td>
+                <td data-erp-field="expected_department">{{ v.expected_department }}</td>
+                <td data-erp-field="validation_status">
+                    <span class="status {% if v.status == 'VALID' %}status-good{% else %}status-bad{% endif %}">
+                        {{ v.status }}
+                    </span>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

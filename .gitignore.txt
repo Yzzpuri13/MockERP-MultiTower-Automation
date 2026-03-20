@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Flask
+instance/
+
+# UiPath
+.local/
+.objects/
+.project/
+.settings/
+.tmh/
+*.nupkg
+
+# Output files
+Output/
+Screenshots/
+
+# Excel temp files
+~$*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env

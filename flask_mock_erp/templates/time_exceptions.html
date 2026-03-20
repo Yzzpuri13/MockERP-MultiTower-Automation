@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Time — Exceptions{% endblock %}
+{% block module %}time{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Payroll Exception Report</h1>
+    <span class="badge" style="background: rgba(248,81,73,0.15); color: #f85149;">{{ exceptions|length }} Exceptions</span>
+</div>
+
+<div data-erp-screen="exception_report">
+    {% for exc in exceptions %}
+    <div class="card" style="margin-bottom: 12px;" data-erp-record-id="{{ exc.timesheet_id }}" data-erp-status="exception">
+        <div class="card-header" style="display: flex; justify-content: space-between;">
+            <span>{{ exc.timesheet_id }} — {{ exc.employee_name }} ({{ exc.employee_id }})</span>
+            <span class="status status-bad">EXCEPTION</span>
+        </div>
+        <div style="padding: 16px; font-size: 13px;">
+            <div style="margin-bottom: 8px; color: #8b949e;">
+                Hours: <strong data-erp-field="hours">{{ exc.hours }}</strong> |
+                Project: <strong data-erp-field="project_code">{{ exc.project_code }}</strong>
+            </div>
+            <div>
+                {% for issue in exc.issues %}
+                <span class="status status-bad" style="margin: 2px;" data-erp-field="issue">{{ issue }}</span>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% if not exceptions %}
+<div class="card" style="padding: 40px; text-align: center; color: #3fb950;">
+    No exceptions found.
+</div>
+{% endif %}
+{% endblock %}

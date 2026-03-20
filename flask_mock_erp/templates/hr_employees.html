@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}HR — Employees{% endblock %}
+{% block module %}hr{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Employee Records</h1>
+    <span class="badge">{{ employees|length }} Records</span>
+</div>
+<div class="card">
+    <div class="card-header">All Employee Records</div>
+    <table data-erp-screen="employee_list">
+        <thead>
+            <tr>
+                <th>Employee ID</th>
+                <th>Name</th>
+                <th>Title</th>
+                <th>Department</th>
+                <th>Status</th>
+                <th>Hire Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for emp in employees %}
+            <tr data-erp-record-id="{{ emp.id }}">
+                <td data-erp-field="employee_id">{{ emp.id }}</td>
+                <td data-erp-field="name">{{ emp.name }}</td>
+                <td data-erp-field="title">{{ emp.title }}</td>
+                <td data-erp-field="department">{{ emp.department }}</td>
+                <td data-erp-field="status">
+                    <span class="status {% if emp.status == 'Active' %}status-good{% elif emp.status == 'Terminated' %}status-bad{% else %}status-warn{% endif %}">
+                        {{ emp.status }}
+                    </span>
+                </td>
+                <td data-erp-field="hire_date">{{ emp.hire_date }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

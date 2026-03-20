@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Time — Timesheets{% endblock %}
+{% block module %}time{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Timesheet Entries</h1>
+    <span class="badge">{{ timesheets|length }} Records</span>
+</div>
+
+<div class="card" style="margin-bottom: 24px;">
+    <div class="card-header">Scheduling Rules</div>
+    <div style="padding: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-size: 13px;" data-erp-screen="scheduling_rules">
+        <div>Max Daily Hours: <strong data-erp-field="max_daily_hours">{{ rules.max_daily_hours }}</strong></div>
+        <div>Min Daily Hours: <strong data-erp-field="min_daily_hours">{{ rules.min_daily_hours }}</strong></div>
+        <div>OT Threshold: <strong data-erp-field="overtime_threshold">{{ rules.overtime_threshold }}h</strong></div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">All Timesheet Entries</div>
+    <table data-erp-screen="timesheet_list">
+        <thead>
+            <tr>
+                <th>TS ID</th>
+                <th>Employee</th>
+                <th>Date</th>
+                <th>Hours</th>
+                <th>Project Code</th>
+                <th>Status</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for ts in timesheets %}
+            <tr data-erp-record-id="{{ ts.id }}">
+                <td data-erp-field="timesheet_id">{{ ts.id }}</td>
+                <td data-erp-field="employee_name">{{ ts.employee_name }} <span style="color: #484f58; font-size: 11px;">({{ ts.employee_id }})</span></td>
+                <td data-erp-field="date">{{ ts.date }}</td>
+                <td data-erp-field="hours" style="{% if ts.hours > rules.max_daily_hours %}color: #f85149; font-weight: 600;{% elif ts.hours < rules.min_daily_hours %}color: #d29922; font-weight: 600;{% endif %}">
+                    {{ ts.hours }}
+                </td>
+                <td data-erp-field="project_code" style="{% if ts.project_code not in rules.valid_project_codes %}color: #f85149;{% endif %}">
+                    {{ ts.project_code }}
+                </td>
+                <td data-erp-field="approval_status">
+                    <span class="status {% if ts.approval_status == 'Approved' %}status-good{% else %}status-warn{% endif %}">
+                        {{ ts.approval_status }}
+                    </span>
+                </td>
+                <td data-erp-field="notes" style="color: #8b949e; font-size: 12px;">{{ ts.notes }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Access — Roles{% endblock %}
+{% block module %}access{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>User Roles & Permissions</h1>
+    <span class="badge">{{ roles|length }} Assignments</span>
+</div>
+<div class="card">
+    <div class="card-header">Access Role Assignments</div>
+    <table data-erp-screen="access_roles">
+        <thead>
+            <tr>
+                <th>Role ID</th>
+                <th>Employee</th>
+                <th>Role</th>
+                <th>Permissions</th>
+                <th>System</th>
+                <th>Review Status</th>
+                <th>Last Review</th>
+                <th>Expiry</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for role in roles %}
+            <tr data-erp-record-id="{{ role.id }}" data-erp-status="{{ role.review_status|lower|replace(' ', '_') }}">
+                <td data-erp-field="role_id">{{ role.id }}</td>
+                <td data-erp-field="employee_name">{{ role.employee_name }} <span style="color: #484f58; font-size: 11px;">({{ role.employee_id }})</span></td>
+                <td data-erp-field="role_name">{{ role.role }}</td>
+                <td data-erp-field="permissions" style="font-size: 11px;">
+                    {% for p in role.permissions.split(',') %}
+                    <span class="badge" style="margin: 1px; {% if 'Admin' in p or 'PII' in p or 'Deploy-Prod' in p %}background: rgba(248,81,73,0.15); color: #f85149;{% endif %}">{{ p }}</span>
+                    {% endfor %}
+                </td>
+                <td data-erp-field="system">{{ role.system }}</td>
+                <td data-erp-field="review_status">
+                    <span class="status {% if role.review_status == 'Current' %}status-good{% elif role.review_status == 'Expired' %}status-bad{% else %}status-warn{% endif %}">
+                        {{ role.review_status }}
+                    </span>
+                </td>
+                <td data-erp-field="last_review">{{ role.last_review }}</td>
+                <td data-erp-field="expiry_date">{{ role.expiry_date }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

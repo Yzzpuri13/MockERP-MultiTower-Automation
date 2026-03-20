@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Access — Review Queue{% endblock %}
+{% block module %}access{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Access Review Queue</h1>
+    <span class="badge" style="background: rgba(248,81,73,0.15); color: #f85149;">{{ review_items|length }} Items</span>
+</div>
+
+<div data-erp-screen="access_review_queue">
+    {% for item in review_items %}
+    <div class="card" style="margin-bottom: 12px;" data-erp-record-id="{{ item.role_id }}" data-erp-status="{{ item.priority|lower }}">
+        <div class="card-header" style="display: flex; justify-content: space-between;">
+            <span>{{ item.role_id }} — {{ item.employee_name }} ({{ item.employee_id }})</span>
+            <div>
+                <span class="badge">{{ item.system }}</span>
+                <span class="status {% if item.priority == 'HIGH' %}status-bad{% else %}status-warn{% endif %}" style="margin-left: 8px;">
+                    {{ item.priority }}
+                </span>
+            </div>
+        </div>
+        <div style="padding: 16px; font-size: 13px;">
+            <div style="margin-bottom: 8px;">
+                Role: <strong data-erp-field="role_name">{{ item.role }}</strong> |
+                Permissions: <span data-erp-field="permissions" style="font-size: 11px;">
+                    {% for p in item.permissions.split(',') %}
+                    <span class="badge" style="margin: 1px; {% if 'Admin' in p or 'PII' in p or 'Deploy-Prod' in p %}background: rgba(248,81,73,0.15); color: #f85149;{% endif %}">{{ p }}</span>
+                    {% endfor %}
+                </span>
+            </div>
+            <div>
+                {% for flag in item.flags %}
+                <span class="status status-bad" style="margin: 2px;" data-erp-field="flag">{{ flag }}</span>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% if not review_items %}
+<div class="card" style="padding: 40px; text-align: center; color: #3fb950;">
+    No reviews required.
+</div>
+{% endif %}
+{% endblock %}

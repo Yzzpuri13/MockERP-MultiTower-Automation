@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block module %}dashboard{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>System Dashboard</h1>
+    <span class="badge">All Towers Online</span>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px;">
+    <div class="card" style="padding: 20px;">
+        <div style="font-size: 12px; color: #8b949e; text-transform: uppercase;">HR Mismatches</div>
+        <div style="font-size: 32px; font-weight: 700; color: #f85149;" data-erp-field="title_mismatches">{{ hr_count }}</div>
+    </div>
+    <div class="card" style="padding: 20px;">
+        <div style="font-size: 12px; color: #8b949e; text-transform: uppercase;">Time Exceptions</div>
+        <div style="font-size: 32px; font-weight: 700; color: #d29922;" data-erp-field="time_exceptions">{{ time_count }}</div>
+    </div>
+    <div class="card" style="padding: 20px;">
+        <div style="font-size: 12px; color: #8b949e; text-transform: uppercase;">Access Reviews</div>
+        <div style="font-size: 32px; font-weight: 700; color: #58a6ff;" data-erp-field="access_reviews">{{ access_count }}</div>
+    </div>
+</div>
+{% endblock %}
