@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "3bZK5Y/I1Vg=",
+  "dgSpecHash": "ZQX9lQWc6w4=",
   "success": true,
   "projectFilePath": "C:\\Users\\yeshu\\Documents\\UIPath\\MockERP-MultiTower-Automation\\uipath\\MockERP_Dispatcher\\.local\\",
   "expectedPackageFiles": [
     "C:\\Users\\yeshu\\.nuget\\packages\\automapper\\9.0.0\\automapper.9.0.0.nupkg.sha512",
+    "C:\\Users\\yeshu\\.nuget\\packages\\avalonedit\\6.1.3.50\\avalonedit.6.1.3.50.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\bitmiracle.docotic.pdf\\9.8.19020-dev\\bitmiracle.docotic.pdf.9.8.19020-dev.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\bitmiracle.docotic.pdf.htmltopdf\\9.8.19020-dev\\bitmiracle.docotic.pdf.htmltopdf.9.8.19020-dev.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\bitmiracle.libtiff.net\\2.4.649\\bitmiracle.libtiff.net.2.4.649.nupkg.sha512",
@@ -96,6 +97,7 @@
     "C:\\Users\\yeshu\\.nuget\\packages\\polly\\7.1.0\\polly.7.1.0.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\radcommons.core\\2.0.1\\radcommons.core.2.0.1.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\rbush.signed\\4.0.0\\rbush.signed.4.0.0.nupkg.sha512",
+    "C:\\Users\\yeshu\\.nuget\\packages\\restsharp\\106.15.0\\restsharp.106.15.0.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\runtime.any.system.collections\\4.3.0\\runtime.any.system.collections.4.3.0.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\runtime.any.system.diagnostics.tools\\4.3.0\\runtime.any.system.diagnostics.tools.4.3.0.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\runtime.any.system.diagnostics.tracing\\4.3.0\\runtime.any.system.diagnostics.tracing.4.3.0.nupkg.sha512",
@@ -285,7 +287,9 @@
     "C:\\Users\\yeshu\\.nuget\\packages\\uipath.uiautomation.activities.runtime\\26.1.0-preview\\uipath.uiautomation.activities.runtime.26.1.0-preview.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\uipath.uiautomation.activities.runtime.design\\26.1.0-preview\\uipath.uiautomation.activities.runtime.design.26.1.0-preview.nupkg.sha512",
     "C:\\Users\\yeshu\\.nuget\\packages\\uipath.uiautomation.design.recoverypanel\\26.1.0-preview\\uipath.uiautomation.design.recoverypanel.26.1.0-preview.nupkg.sha512",
-    "C:\\Users\\yeshu\\.nuget\\packages\\uipath.vision\\3.16.0\\uipath.vision.3.16.0.nupkg.sha512"
+    "C:\\Users\\yeshu\\.nuget\\packages\\uipath.vision\\3.16.0\\uipath.vision.3.16.0.nupkg.sha512",
+    "C:\\Users\\yeshu\\.nuget\\packages\\uipath.webapi.activities\\2.4.0\\uipath.webapi.activities.2.4.0.nupkg.sha512",
+    "C:\\Users\\yeshu\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.4.0\\uipath.webapi.activities.runtime.2.4.0.nupkg.sha512"
   ],
   "logs": []
 }

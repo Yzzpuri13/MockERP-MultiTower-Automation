@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "REFramework Preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "7777", "--directory", "/tmp/refw-preview"],
+      "port": 7777
+    }
+  ]
+}

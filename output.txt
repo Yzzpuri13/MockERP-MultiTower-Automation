@@ -1,0 +1,1021 @@
+04/09/2026 22:59:18 => [Trace] Debug started for project: MockERP_Dispatcher
+04/09/2026 22:59:18 => [Information] MockERP_Dispatcher execution started
+{
+  "message": "MockERP_Dispatcher execution started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "22:59:18",
+  "fileName": "Main",
+  "initiatedBy": "Studio",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:19 => [Information] The primary screen resolution is: 1920 x 1080
+{
+  "message": "The primary screen resolution is: 1920 x 1080",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:19",
+  "fileName": "Main",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:20 => [Trace] Initializing settings...
+{
+  "message": "Initializing settings...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "22:59:20",
+  "fileName": "InitAllSettings",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:22 => [Trace] Killing processes...
+{
+  "message": "Killing processes...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "22:59:22",
+  "fileName": "KillAllProcesses",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:22 => [Information] Config keys count: 28
+{
+  "message": "Config keys count: 28",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:22",
+  "fileName": "InitAllApplications",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:22 => [Information] API Base URL: http://localhost:5000/api
+{
+  "message": "API Base URL: http://localhost:5000/api",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:22",
+  "fileName": "InitAllApplications",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:24 => [Error] Health response: {
+  "status": "healthy",
+  "timestamp": "2026-04-09T22:59:24.482917",
+  "version": "1.0.0"
+}
+{
+  "message": "Health response: {\n  \"status\": \"healthy\",\n  \"timestamp\": \"2026-04-09T22:59:24.482917\",\n  \"version\": \"1.0.0\"\n}\n",
+  "level": "Error",
+  "logType": "User",
+  "timeStamp": "22:59:24",
+  "fileName": "InitAllApplications",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:24 => [Information] Dispatcher: Scanning all towers...
+{
+  "message": "Dispatcher: Scanning all towers...",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:24",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:30 => [Information] Dispatcher: API calls complete. HR: 1974 chars, Time: 2775 chars, Access: 3742 chars
+{
+  "message": "Dispatcher: API calls complete. HR: 1974 chars, Time: 2775 chars, Access: 3742 chars",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:30",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Information] Created HR queue item: EMP006
+{
+  "message": "Created HR queue item: EMP006",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Information] Created HR queue item: EMP007
+{
+  "message": "Created HR queue item: EMP007",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Information] Created HR queue item: EMP008
+{
+  "message": "Created HR queue item: EMP008",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:31 => [Information] Created HR queue item: EMP013
+{
+  "message": "Created HR queue item: EMP013",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:31",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Information] Created HR queue item: EMP014
+{
+  "message": "Created HR queue item: EMP014",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Information] Created Time queue item: TS006
+{
+  "message": "Created Time queue item: TS006",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Information] Created Time queue item: TS007
+{
+  "message": "Created Time queue item: TS007",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Information] Created Time queue item: TS008
+{
+  "message": "Created Time queue item: TS008",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Information] Created Time queue item: TS009
+{
+  "message": "Created Time queue item: TS009",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:32 => [Information] Created Time queue item: TS010
+{
+  "message": "Created Time queue item: TS010",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:32",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Information] Created Time queue item: TS012
+{
+  "message": "Created Time queue item: TS012",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Information] Created Time queue item: TS015
+{
+  "message": "Created Time queue item: TS015",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Information] Created Access queue item: ACR006
+{
+  "message": "Created Access queue item: ACR006",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Information] Created Access queue item: ACR007
+{
+  "message": "Created Access queue item: ACR007",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Information] Created Access queue item: ACR008
+{
+  "message": "Created Access queue item: ACR008",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:33 => [Information] Created Access queue item: ACR009
+{
+  "message": "Created Access queue item: ACR009",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:33",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Created Access queue item: ACR010
+{
+  "message": "Created Access queue item: ACR010",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Created Access queue item: ACR011
+{
+  "message": "Created Access queue item: ACR011",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Created Access queue item: ACR012
+{
+  "message": "Created Access queue item: ACR012",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Created Access queue item: ACR013
+{
+  "message": "Created Access queue item: ACR013",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Warning] UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: 
+Error creating Transaction. Duplicate Reference. Error code: 1016
+   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)
+   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)
+   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+{
+  "message": "UiPath.Core.Activities.OrchestratorHttpException: Status code: 409 (Conflict). Orchestrator response: \r\nError creating Transaction. Duplicate Reference. Error code: 1016\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.BuildAndThrowExceptionFromResponse(HttpResponseMessage response, String responseContent)\r\n   at UiPath.Core.Activities.HttpStatusCodeExtension.OrchestratorEnsureStatusCode(HttpResponseMessage response)\r\n   at UiPath.Core.Activities.BaseQueueActivity.EndExecute(NativeActivityContext context, IAsyncResult result)",
+  "level": "Warning",
+  "logType": "Default",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Created Access queue item: ACR014
+{
+  "message": "Created Access queue item: ACR014",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Dispatcher: Processing tower scan1
+{
+  "message": "Dispatcher: Processing tower scan1",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "Main",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "Process",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:34 => [Information] Dispatcher: Transaction processed successfully
+{
+  "message": "Dispatcher: Transaction processed successfully",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:34",
+  "fileName": "SetTransactionStatus",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "logF_TransactionID": "DispatcherComplete",
+  "logF_TransactionNumber": "1",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+04/09/2026 22:59:35 => [Information] Dispatcher: Scan complete. Stopping.
+{
+  "message": "Dispatcher: Scan complete. Stopping.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:35",
+  "fileName": "GetTransactionData",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:35 => [Information] Process finished due to no more transaction data
+{
+  "message": "Process finished due to no more transaction data",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "22:59:35",
+  "fileName": "Main",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:35 => [Trace] Closing applications...
+{
+  "message": "Closing applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "22:59:35",
+  "fileName": "CloseAllApplications",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}
+04/09/2026 22:59:35 => [Information] MockERP_Dispatcher execution ended in: 00:00:16
+{
+  "message": "MockERP_Dispatcher execution ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "22:59:35",
+  "fileName": "Main",
+  "totalExecutionTimeInSeconds": 16,
+  "totalExecutionTime": "00:00:16",
+  "jobId": "f22c27c6-7cee-48ff-a77b-05bd48f9b6f7",
+  "robotName": "yeshupuri7@gmail.com-attended",
+  "machineId": 5056762,
+  "userKey": "1de46d19-88a5-42ad-a840-55238fdcb068",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 6755419,
+  "logF_BusinessProcessName": "MockERP_MultiTower",
+  "businessOperationId": "e4cabb4cea1743cabb82e1bda9030eac-83a403e2f8cb40beaba25bef88b823c5"
+}

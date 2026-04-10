@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:portfolio-phi-puce-mz7drnbvpr.vercel.app)",
+      "Bash(gh repo:*)",
+      "Bash(git ls-remote:*)",
+      "Read(//tmp/**)",
+      "Read(//c/Users/yeshu/AppData/Local/Temp/portfolio/**)",
+      "Read(//c/Users/yeshu/**)",
+      "Read(//c/tmp/portfolio/src/data/**)",
+      "Read(//c/Users/yeshu/Documents/UIPath/MockERP-MultiTower-Automation/$TEMP/portfolio/src/data/**)",
+      "Bash(python -c \":*)"
+    ]
+  }
+}
